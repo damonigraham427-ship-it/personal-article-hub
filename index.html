@@ -103,7 +103,7 @@
 </div>
 
 <!-- Reader overlay -->
-<div id="reader" hidden style="position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column;">
+<div id="reader" hidden style="position:fixed;inset:0;z-index:70;background:var(--bg);flex-direction:column;">
   <div id="readerProgress" style="height:.3rem;background:#ffffff1a;"><i style="display:block;height:100%;width:0;background:var(--accent);"></i></div>
   <div style="display:flex;align-items:center;gap:.6rem;padding:.6rem 3vw;border-bottom:1px solid #ffffff14;">
     <button class="btn" id="readerBack">&#8592; Back</button>
@@ -114,7 +114,7 @@
   <div id="readerScroll" style="flex:1;overflow-y:auto;">
     <article id="readerBody" style="max-width:52rem;margin:0 auto;padding:2rem 1.2rem 4rem;font-size:1.18rem;line-height:1.65;"></article>
   </div>
-  <div id="pageBar" hidden style="display:flex;align-items:center;justify-content:space-between;padding:.6rem 3vw;border-top:1px solid #ffffff14;">
+  <div id="pageBar" hidden style="align-items:center;justify-content:space-between;padding:.6rem 3vw;border-top:1px solid #ffffff14;">
     <button class="btn" id="pagePrev">&#8592; Prev</button>
     <span id="pageInfo" style="color:var(--muted);"></span>
     <button class="btn" id="pageNext">Next &#8594;</button>
@@ -122,6 +122,10 @@
 </div>
 
 <style>
+  #reader{display:flex;}
+  #reader[hidden]{display:none !important;}
+  #pageBar{display:flex;}
+  #pageBar[hidden]{display:none !important;}
   #readerBody h2{font-size:1.7rem;line-height:1.2;margin:1.6em 0 .5em;}
   #readerBody h3{font-size:1.35rem;margin:1.3em 0 .4em;}
   #readerBody p{margin:.7em 0;}
